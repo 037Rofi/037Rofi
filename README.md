@@ -73,9 +73,5 @@ Saya seorang **desainer grafis** yang berfokus pada konten media sosial. Di **Fi
 
 <!-- ================= PENUTUP ANIMASI ================= -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=18&duration=2500&pause=800&color=F24E1E&center=true&vCenter=true&width=500&lines=Terima+kasih+sudah+mampir+%E2%9C%A8;Mari+buat+sesuatu+yang+keren+bareng!" alt="Closing animation" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,50:7c3aed,100:db2777&height=140&section=footer&animation=twinkling" width="100%" alt="footer" />
+  <img src="./assets/cat-fight.gif" width="400" alt="Cat Fight Animation">
 </p>
