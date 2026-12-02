@@ -1,6 +1,6 @@
 <!-- ================= HEADER ANIMASI ================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=037Rofi&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Social%20Media%20Designer%20%7C%20Figma%20%26%20Canva%20Templates&descSize=20&descAlignY=60" width="100%" alt="header" />
+  <img src="header.svg" width="100%" alt="037Rofi - Social Media Designer" />
 </p>
 
 <!-- ================= TEKS KETIK ANIMASI ================= -->
@@ -82,5 +82,5 @@ Saya seorang **desainer grafis** yang berfokus pada konten media sosial. Di **Fi
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=140&section=footer&animation=twinkling" width="100%" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,50:7c3aed,100:db2777&height=140&section=footer&animation=twinkling" width="100%" alt="footer" />
 </p>
