@@ -74,7 +74,7 @@ Saya seorang **desainer grafis** yang berfokus pada konten media sosial. Di **Fi
 <!-- ================= PENUTUP ANIMASI ================= -->
 <p align="center">
   <img
-    src="./assets/Chibi%20Cat%20Chase%20Fight%20Animation.gif"
+    src="./assets/Chibi Cat Chase Fight Animation.gif"
     width="600"
     alt="Chibi Cat Chase Fight Animation"
   />
