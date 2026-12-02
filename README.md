@@ -1,6 +1,6 @@
 <!-- ================= HEADER ANIMASI ================= -->
 <p align="center">
-  <img src="header.svg" width="100%" alt="037Rofi - Social Media Designer" />
+  <img src="header2.svg" width="100%" alt="037Rofi - Social Media Designer" />
 </p>
 
 <!-- ================= TEKS KETIK ANIMASI ================= -->
