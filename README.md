@@ -74,21 +74,17 @@ Saya seorang **desainer grafis** yang berfokus pada konten media sosial. Di **Fi
 <!-- ================= PENUTUP ANIMASI ================= -->
 <p align="center">
   <img
-    src="./cat-fight-footer.svg"
-    width="450"
-    alt="Two Cats Fighting Animation"
+    src="./assets/cat-chase-and-fight-footer.gif"
+    width="600"
+    alt="Cat Chase and Fight Animation"
   />
 </p>
 
-<h3 align="center">🐾 Thanks for Visiting My Profile!</h3>
+<h3 align="center">
+  🐾 Thanks for Visiting!
+</h3>
 
 <p align="center">
   <i>Design • Create • Inspire</i>
 </p>
 
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"
-    width="100%"
-  />
-</p>
