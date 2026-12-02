@@ -74,16 +74,16 @@ Saya seorang **desainer grafis** yang berfokus pada konten media sosial. Di **Fi
 <!-- ================= PENUTUP ANIMASI ================= -->
 <p align="center">
   <img
-    src="./assets/Chibi Cat Chase Fight Animation.gif"
-    width="600"
-    alt="Chibi Cat Chase Fight Animation"
+    src="./assets/cat-fight-long.gif"
+    width="500"
+    alt="Long Cat Fight Animation"
   />
 </p>
 
-<h3 align="center">
-  🐾 Thanks for Visiting!
-</h3>
+<h3 align="center">🐾 Thanks for Visiting My Profile!</h3>
 
 <p align="center">
   <i>Design • Create • Inspire</i>
 </p>
+
+</div>
