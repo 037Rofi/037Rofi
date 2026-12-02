@@ -3,12 +3,7 @@
   <img src="header2.svg" width="100%" alt="037Rofi - Social Media Designer" />
 </p>
 
-<!-- ================= TEKS KETIK ANIMASI ================= -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Hai%2C+saya+Desainer+Grafis+%F0%9F%8E%A8;Desain+konten+media+sosial+di+Figma;Template+siap+pakai+di+Canva;Yuk+kolaborasi+bareng!+%F0%9F%9A%80" alt="Typing animation" />
-</p>
 
----
 
 ## 👋 Tentang Saya
 
