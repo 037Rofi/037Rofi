@@ -74,9 +74,9 @@ Saya seorang **desainer grafis** yang berfokus pada konten media sosial. Di **Fi
 <!-- ================= PENUTUP ANIMASI ================= -->
 <p align="center">
   <img
-    src="./assets/Chibi Cat Chase Fight Animation.gif"
-    width="500"
-    alt="Long Cat Fight Animation"
+    src="./cat-fight-footer.svg"
+    width="450"
+    alt="Two Cats Fighting Animation"
   />
 </p>
 
@@ -86,4 +86,10 @@ Saya seorang **desainer grafis** yang berfokus pada konten media sosial. Di **Fi
   <i>Design • Create • Inspire</i>
 </p>
 
-</div>
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"
+    width="100%"
+  />
+</p>
+
